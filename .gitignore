@@ -1,0 +1,4 @@
+kit-tmp/
+kit/
+__pycache__/
+*.tar.gz
